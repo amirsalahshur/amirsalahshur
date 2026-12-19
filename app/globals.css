@@ -185,8 +185,9 @@ button:focus-visible, a:focus-visible { outline: 3px solid var(--focus); outline
 .print-resume { display:none; }
 @media print {
   :root,[data-theme=dark] { --bg:#fff; --surface:#fff; --ink:#14231d; --muted:#35453d; --accent:#175a47; --quiet:#35453d; --soft:#f1f2f1; --border:#d7ded9; --accent-bg:#e9f2ec; color-scheme:light; }
-  @page { margin: 13mm 14mm; }
-  body { background:#fff; color:#14231d; font-size:9.5pt; line-height:1.45; }
+  @page { margin: 15mm 15mm; background: #fff; }
+  html, body { background:#fff !important; color-scheme:light !important; }
+  body { color:#14231d; font-size:10.5pt; line-height:1.55; }
   .site-header,.portfolio-main,.site-footer,.skip-link { display:none !important; }
   .print-resume { display:block; }
   .resume-header { border-bottom:2px solid #175a47; padding-bottom:9pt; }
@@ -195,14 +196,15 @@ button:focus-visible, a:focus-visible { outline: 3px solid var(--focus); outline
   .resume-header .resume-role { color:#175a47; font-size:13pt; font-weight:660; }
   .resume-summary { margin:9pt 0 12pt; }
   .print-resume section { margin-top:12pt; }
-  .print-resume h2 { font-size:13pt; color:#175a47; letter-spacing:-.024em; line-height:1.2; border-bottom:1px solid #d7ded9; padding-bottom:3pt; margin-bottom:7pt; break-after:avoid; }
-  .print-resume h3 { font-size:10pt; font-weight:680; line-height:1.25; margin-bottom:3pt; }
+  .print-resume h2 { font-size:14pt; color:#175a47; letter-spacing:-.024em; line-height:1.2; border-bottom:1px solid #d7ded9; padding-bottom:3pt; margin-bottom:7pt; break-after:avoid; }
+  .print-resume h3 { font-size:11pt; font-weight:680; line-height:1.25; margin-bottom:3pt; }
   .print-resume h3 span { color:#566461; font-size:8pt; font-weight:450; }
   .print-resume article { break-inside:avoid; margin-bottom:8pt; }
   .print-resume ul { padding-left:13pt; margin:4pt 0 0; }
   .print-resume li + li { margin-top:2pt; }
-  .resume-projects { display:grid; grid-template-columns:1fr 1fr; gap:4pt 15pt; }
-  .resume-projects p { font-size:9pt; }
-  .resume-stack { color:#175a47; font-size:8pt !important; margin-top:3pt; }
+  .print-project-section { break-before:page; margin-top:0 !important; }
+  .resume-projects { display:grid; grid-template-columns:1fr 1fr; gap:10pt 16pt; }
+  .resume-projects p { font-size:10pt; }
+  .resume-stack { color:#175a47; font-size:9pt !important; margin-top:3pt; }
   .resume-toolkit p { margin-bottom:4pt; break-inside:avoid; }
 }

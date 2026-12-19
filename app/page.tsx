@@ -32,8 +32,8 @@ export default function Home() {
           <h2>Technical toolkit</h2>
           <div className="resume-toolkit">{capabilities.map(group => <p key={group.title}><strong>{group.title}:</strong> {group.tools.join(", ")}</p>)}</div>
         </section>
-        <section>
-          <h2>Selected projects</h2>
+        <section className="print-project-section">
+          <h2>Selected projects — Amir Salahshur</h2>
           <div className="resume-projects">{projects.map(project => <article key={project.id}><h3>{project.title} <span>{project.status}</span></h3><p>{project.description}</p><p className="resume-stack">{project.stack.join(" · ")}</p></article>)}</div>
         </section>
       </div>
