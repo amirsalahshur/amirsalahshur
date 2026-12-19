@@ -99,7 +99,8 @@ def fetch_public():
         languages.update(values)
     return {"as_of":last.isoformat(),"public_repos":len(repos),"original_repos":len(owned),
             "original_stars":sum(r["stargazers_count"] for r in owned),
-            "languages":dict(languages),"daily":daily}
+            "languages":dict(languages),"daily":daily,
+            "repositories":[{"name":r["name"],"stars":r["stargazers_count"],"pushed_at":r.get("pushed_at"),"fork":r["fork"]} for r in sorted(repos,key=lambda r:r["name"].lower())]}
 
 def format_date(s):
     return dt.date.fromisoformat(s).strftime("%d %b %Y")

@@ -27,14 +27,14 @@ jobs:
           sudo apt-get update -qq
           sudo apt-get install -y --no-install-recommends fonts-dejavu-core
       - name: Render current public GitHub data
-        run: python scripts/render_profile.py --charts-only
+        run: python scripts/render_motion.py --charts-only
         env:
           GITHUB_TOKEN: ${{ github.token }}
       - name: Commit refreshed public charts
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add assets/profile/overview.png assets/profile/languages.png assets/profile/activity.png assets/profile/calendar.png assets/profile/contribution-pulse.gif assets/profile/public-data.json
+          git add assets/profile/motion/overview-*.png assets/profile/motion/activity-* assets/profile/motion/languages-* assets/profile/motion/calendar-* assets/profile/motion/project-*.png assets/profile/public-data.json
           if git diff --cached --quiet; then
             echo "Profile visuals are already current."
             exit 0
