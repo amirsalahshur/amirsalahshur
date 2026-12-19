@@ -4,9 +4,19 @@
 
 **Software Engineer · Full-stack & DevOps**
 
-Building software and engineering the systems behind it.
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/profile/typing-static.png">
+  <img src="assets/profile/typing.gif" width="100%" alt="Building software. Engineering systems. Full-stack, DevOps, automation and applied AI.">
+</picture>
 
-[Portfolio source](https://github.com/amirsalahshur/amirsalahshur) · [LinkedIn](https://linkedin.com/in/amirsalahshur) · [GitHub](https://github.com/amirsalahshur?tab=repositories) · [Email](mailto:amirsalahshur2@gmail.com)
+<a href="https://github.com/amirsalahshur/amirsalahshur"><img src="assets/profile/buttons/portfolio.png" height="34" alt="Portfolio source"></a>
+<a href="https://github.com/amirsalahshur?tab=repositories"><img src="assets/profile/buttons/github.png" height="34" alt="GitHub repositories"></a>
+<a href="https://linkedin.com/in/amirsalahshur"><img src="assets/profile/buttons/linkedin.png" height="34" alt="LinkedIn"></a>
+<a href="mailto:amirsalahshur2@gmail.com"><img src="assets/profile/buttons/email.png" height="34" alt="Email"></a>
+<a href="https://t.me/Amir_salahshurr"><img src="assets/profile/buttons/telegram.png" height="34" alt="Telegram"></a>
+<a href="https://x.com/salahshur_amir"><img src="assets/profile/buttons/x.png" height="34" alt="X / Twitter"></a>
+
+[About](#about) · [Selected work](#selected-work) · [Technical toolkit](#technical-toolkit) · [GitHub activity](#github-activity)
 
 </div>
 
@@ -61,12 +71,52 @@ Some work belongs to private repositories or client environments. Summaries omit
 
 ## Technical toolkit
 
+### Full-stack
+
+<img src="assets/profile/skills/typescript.png" height="27" alt="TypeScript"> <img src="assets/profile/skills/javascript.png" height="27" alt="JavaScript"> <img src="assets/profile/skills/react.png" height="27" alt="React"> <img src="assets/profile/skills/nextjs.png" height="27" alt="Next.js"> <img src="assets/profile/skills/nodejs.png" height="27" alt="Node.js"> <img src="assets/profile/skills/express.png" height="27" alt="Express"> <img src="assets/profile/skills/htmlcss.png" height="27" alt="HTML / CSS">
+
+### Backend & data
+
+<img src="assets/profile/skills/python.png" height="27" alt="Python"> <img src="assets/profile/skills/go.png" height="27" alt="Go"> <img src="assets/profile/skills/rust.png" height="27" alt="Rust"> <img src="assets/profile/skills/postgresql.png" height="27" alt="PostgreSQL"> <img src="assets/profile/skills/mongodb.png" height="27" alt="MongoDB"> <img src="assets/profile/skills/redis.png" height="27" alt="Redis"> <img src="assets/profile/skills/rabbitmq.png" height="27" alt="RabbitMQ">
+
+### DevOps & networking
+
+<img src="assets/profile/skills/linux.png" height="27" alt="Linux"> <img src="assets/profile/skills/docker.png" height="27" alt="Docker"> <img src="assets/profile/skills/nginx.png" height="27" alt="Nginx"> <img src="assets/profile/skills/githubactions.png" height="27" alt="GitHub Actions"> <img src="assets/profile/skills/prometheus.png" height="27" alt="Prometheus"> <img src="assets/profile/skills/grafana.png" height="27" alt="Grafana"> <img src="assets/profile/skills/routeros.png" height="27" alt="RouterOS">
+
+### Automation & applied AI
+
+<img src="assets/profile/skills/n8n.png" height="27" alt="n8n"> <img src="assets/profile/skills/clickup.png" height="27" alt="ClickUp"> <img src="assets/profile/skills/telegramapi.png" height="27" alt="Telegram API"> <img src="assets/profile/skills/playwright.png" height="27" alt="Playwright"> <img src="assets/profile/skills/tensorflow.png" height="27" alt="TensorFlow"> <img src="assets/profile/skills/lstm.png" height="27" alt="LSTM"> <img src="assets/profile/skills/nsgaiii.png" height="27" alt="NSGA-III">
+
+<details>
+<summary>Complete technical toolkit</summary>
+
 | Discipline | Technologies |
 | --- | --- |
 | Full-stack | TypeScript, JavaScript, React, Next.js, Node.js, Express, REST APIs |
 | Backend & data | Python, Go, SQL, PostgreSQL, MongoDB, Redis, RabbitMQ, WebSockets |
 | DevOps & networking | Linux, Docker, Docker Compose, Nginx, Git, GitHub Actions, Prometheus, Grafana, RouterOS |
 | Automation & AI | n8n, ClickUp API, Telegram Bot API, Playwright, TensorFlow, LSTM, NSGA-III, agent workflows |
+
+</details>
+
+## GitHub activity
+
+<div align="center">
+
+<img src="assets/profile/overview.png" width="100%" alt="Public GitHub repositories, original repositories, stars, visible contributions, current and longest streak.">
+
+<img src="assets/profile/activity.png" width="100%" alt="Weekly public contribution activity over the past 365 days.">
+
+<img src="assets/profile/languages.png" width="100%" alt="Language distribution by reported bytes in public original repositories.">
+
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/profile/calendar.png">
+  <img src="assets/profile/contribution-pulse.gif" width="100%" alt="Animated public contribution calendar, traversing weekly columns without altering contribution counts.">
+</picture>
+
+</div>
+
+These visualizations are based on public GitHub data, not private workloads or proficiency scores. [Open live GitHub activity](https://github.com/amirsalahshur#contribution-activity) · [Data snapshot](assets/profile/public-data.json)
 
 ## Connect
 
