@@ -3,7 +3,7 @@ export const identity = {
   role: "Software Engineer · Full-stack & DevOps",
   description: "Software engineering across full-stack products, workflow automation, reliable infrastructure, and applied AI.",
   email: "amirsalahshur2@gmail.com",
-  url: "https://amirsalahshur.xyz",
+  url: process.env.NEXT_PUBLIC_SITE_URL || "https://amirsalahshur.github.io/amirsalahshur",
   github: "https://github.com/amirsalahshur",
   linkedin: "https://linkedin.com/in/amirsalahshur",
   telegram: "https://t.me/Amir_salahshurr",

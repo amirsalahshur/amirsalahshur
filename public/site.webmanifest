@@ -2,13 +2,13 @@
   "name": "Amir Salahshur \u2014 Portfolio",
   "short_name": "Amir Salahshur",
   "description": "Software engineering, automation, infrastructure and applied AI.",
-  "start_url": "/",
+  "start_url": "./",
   "display": "standalone",
   "background_color": "#f7f8f6",
   "theme_color": "#17684f",
   "icons": [
     {
-      "src": "/icon.png",
+      "src": "./icon.png",
       "sizes": "128x128",
       "type": "image/png",
       "purpose": "any"

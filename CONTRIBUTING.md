@@ -11,7 +11,7 @@ npm run lint
 npm run build
 ```
 
-The build produces a static site in `out/`. GitHub Actions deploys the default branch to GitHub Pages.
+The build produces a static site in `out/`. GitHub Actions deploys the default branch to GitHub Pages. The default production base path is `/amirsalahshur`. Set `NEXT_PUBLIC_SITE_URL` to an owned, verified custom domain and configure GitHub Pages accordingly if a custom domain is needed. The previous custom domain is no longer linked.
 
 ## Structure
 

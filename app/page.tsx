@@ -21,7 +21,7 @@ export default function Home() {
         <header className="resume-header">
           <h1>{identity.name}</h1>
           <p className="resume-role">{identity.role}</p>
-          <p>{identity.email} · {identity.url} · github.com/amirsalahshur · linkedin.com/in/amirsalahshur</p>
+          <p>{identity.email} · github.com/amirsalahshur · linkedin.com/in/amirsalahshur</p>
         </header>
         <p className="resume-summary">{identity.description} Focused on maintainable systems, evidence-led delivery and reliable operation.</p>
         <section>

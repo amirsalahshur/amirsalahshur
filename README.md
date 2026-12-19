@@ -6,7 +6,7 @@
 
 Building software and engineering the systems behind it.
 
-[Portfolio](https://amirsalahshur.xyz) · [LinkedIn](https://linkedin.com/in/amirsalahshur) · [GitHub](https://github.com/amirsalahshur?tab=repositories) · [Email](mailto:amirsalahshur2@gmail.com)
+[Portfolio source](https://github.com/amirsalahshur/amirsalahshur) · [LinkedIn](https://linkedin.com/in/amirsalahshur) · [GitHub](https://github.com/amirsalahshur?tab=repositories) · [Email](mailto:amirsalahshur2@gmail.com)
 
 </div>
 
@@ -72,7 +72,7 @@ Some work belongs to private repositories or client environments. Summaries omit
 
 For software projects, engineering collaborations, and technical discussions: **[amirsalahshur2@gmail.com](mailto:amirsalahshur2@gmail.com)**
 
-[Portfolio](https://amirsalahshur.xyz) · [LinkedIn](https://linkedin.com/in/amirsalahshur) · [Telegram](https://t.me/Amir_salahshurr) · [X](https://x.com/salahshur_amir)
+[Portfolio source](https://github.com/amirsalahshur/amirsalahshur) · [LinkedIn](https://linkedin.com/in/amirsalahshur) · [Telegram](https://t.me/Amir_salahshurr) · [X](https://x.com/salahshur_amir)
 
 <details>
 <summary>Portfolio development</summary>

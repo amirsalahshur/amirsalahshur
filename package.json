@@ -6,7 +6,7 @@
   "author": {
     "name": "Amir Salahshur",
     "email": "amirsalahshur2@gmail.com",
-    "url": "https://amirsalahshur.xyz"
+    "url": "https://github.com/amirsalahshur"
   },
   "scripts": {
     "dev": "next dev",
@@ -14,7 +14,7 @@
     "start": "next start",
     "lint": "next lint",
     "export": "next build",
-    "deploy": "npm run build && touch out/.nojekyll && touch out/CNAME && echo 'amirsalahshur.xyz' > out/CNAME"
+    "deploy": "npm run build && touch out/.nojekyll"
   },
   "dependencies": {
     "next": "^15.0.3",
