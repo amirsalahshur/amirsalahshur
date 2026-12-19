@@ -252,7 +252,7 @@ BUTTONS=[("portfolio","PORTFOLIO SOURCE","#17684f"),("github","GITHUB","#303b36"
 SKILLS={
 "full-stack":[("typescript","TypeScript","#55a9e7"),("javascript","JavaScript","#e7c84e"),("react","React","#75cdeb"),("nextjs","Next.js","#e1e9e5"),("nodejs","Node.js","#89c67a"),("express","Express","#c5d6c9"),("htmlcss","HTML / CSS","#e79470")],
 "backend":[("python","Python","#5aa5dc"),("go","Go","#69bfd3"),("rust","Rust","#d99774"),("postgresql","PostgreSQL","#679ac5"),("mongodb","MongoDB","#78c98b"),("redis","Redis","#e5827b"),("rabbitmq","RabbitMQ","#eea261")],
-"infra":[("linux","Linux","#e7c84e"),("docker","Docker","#55a9e7"),("nginx","Nginx","#67c38b"),("githubactions","GitHub Actions","#87b4e8"),("prometheus","Prometheus","#eea261"),("grafana","Grafana","#dba66c"),("routeros","RouterOS","#98c8af")],
+"infra":[("linux","Linux","#e7c84e"),("docker","Docker","#55a9e7"),("nginx","Nginx","#67c38b"),("githubactions","GitHub Actions","#87b4e8"),("prometheus","Prometheus","#eea261"),("grafana","Grafana","#dba66c"),("routeros","RouterOS","#98c8af"),("git","Git","#f05032"),("kubernetes","Kubernetes","#326ce5")],
 "automation":[("n8n","n8n","#e982ac"),("clickup","ClickUp","#b3a5f4"),("telegramapi","Telegram API","#69bfd3"),("playwright","Playwright","#7ad1a0"),("tensorflow","TensorFlow","#eea261"),("lstm","LSTM","#a5c9b9"),("nsgaiii","NSGA-III","#a5c9b9")]}
 
 def render_badges():

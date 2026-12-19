@@ -1,0 +1,472 @@
+{
+  "activity": {
+    "rect": [
+      840,
+      480,
+      120,
+      120
+    ],
+    "source": "https://feathericons.com/",
+    "type": "Generic Feather pictogram"
+  },
+  "build": {
+    "rect": [
+      360,
+      600,
+      120,
+      120
+    ],
+    "source": "https://feathericons.com/",
+    "type": "Generic Feather pictogram"
+  },
+  "calendar": {
+    "rect": [
+      120,
+      600,
+      120,
+      120
+    ],
+    "source": "https://feathericons.com/",
+    "type": "Generic Feather pictogram"
+  },
+  "clickup": {
+    "rect": [
+      600,
+      360,
+      120,
+      120
+    ],
+    "source": "https://simpleicons.org/?q=Clickup",
+    "type": "Simple Icons brand mark"
+  },
+  "css": {
+    "rect": [
+      840,
+      0,
+      120,
+      120
+    ],
+    "source": "https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg",
+    "type": "Devicon original brand artwork"
+  },
+  "deploy": {
+    "rect": [
+      600,
+      600,
+      120,
+      120
+    ],
+    "source": "https://feathericons.com/",
+    "type": "Generic Feather pictogram"
+  },
+  "design": {
+    "rect": [
+      240,
+      600,
+      120,
+      120
+    ],
+    "source": "https://feathericons.com/",
+    "type": "Generic Feather pictogram"
+  },
+  "docker": {
+    "rect": [
+      0,
+      240,
+      120,
+      120
+    ],
+    "source": "https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg",
+    "type": "Devicon original brand artwork"
+  },
+  "email": {
+    "rect": [
+      0,
+      480,
+      120,
+      120
+    ],
+    "source": "https://feathericons.com/",
+    "type": "Generic Feather pictogram"
+  },
+  "express": {
+    "rect": [
+      600,
+      0,
+      120,
+      120
+    ],
+    "source": "https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original.svg",
+    "type": "Devicon original brand artwork"
+  },
+  "git": {
+    "rect": [
+      240,
+      360,
+      120,
+      120
+    ],
+    "source": "https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg",
+    "type": "Devicon original brand artwork"
+  },
+  "github": {
+    "rect": [
+      0,
+      360,
+      120,
+      120
+    ],
+    "source": "https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg",
+    "type": "Devicon original brand artwork"
+  },
+  "githubactions": {
+    "rect": [
+      240,
+      240,
+      120,
+      120
+    ],
+    "source": "https://raw.githubusercontent.com/devicons/devicon/master/icons/githubactions/githubactions-original.svg",
+    "type": "Devicon original brand artwork"
+  },
+  "go": {
+    "rect": [
+      120,
+      120,
+      120,
+      120
+    ],
+    "source": "https://raw.githubusercontent.com/devicons/devicon/master/icons/go/go-original.svg",
+    "type": "Devicon original brand artwork"
+  },
+  "grafana": {
+    "rect": [
+      480,
+      240,
+      120,
+      120
+    ],
+    "source": "https://raw.githubusercontent.com/devicons/devicon/master/icons/grafana/grafana-original.svg",
+    "type": "Devicon original brand artwork"
+  },
+  "html": {
+    "rect": [
+      720,
+      0,
+      120,
+      120
+    ],
+    "source": "https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg",
+    "type": "Devicon original brand artwork"
+  },
+  "javascript": {
+    "rect": [
+      120,
+      0,
+      120,
+      120
+    ],
+    "source": "https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg",
+    "type": "Devicon original brand artwork"
+  },
+  "kubernetes": {
+    "rect": [
+      360,
+      360,
+      120,
+      120
+    ],
+    "source": "https://raw.githubusercontent.com/devicons/devicon/master/icons/kubernetes/kubernetes-original.svg",
+    "type": "Devicon original brand artwork"
+  },
+  "layers": {
+    "rect": [
+      0,
+      600,
+      120,
+      120
+    ],
+    "source": "https://feathericons.com/",
+    "type": "Generic Feather pictogram"
+  },
+  "linkedin": {
+    "rect": [
+      120,
+      360,
+      120,
+      120
+    ],
+    "source": "https://raw.githubusercontent.com/devicons/devicon/master/icons/linkedin/linkedin-original.svg",
+    "type": "Devicon original brand artwork"
+  },
+  "linux": {
+    "rect": [
+      840,
+      120,
+      120,
+      120
+    ],
+    "source": "https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg",
+    "type": "Devicon original brand artwork"
+  },
+  "lstm": {
+    "rect": [
+      240,
+      480,
+      120,
+      120
+    ],
+    "source": "https://feathericons.com/",
+    "type": "Generic Feather pictogram"
+  },
+  "mongodb": {
+    "rect": [
+      480,
+      120,
+      120,
+      120
+    ],
+    "source": "https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg",
+    "type": "Devicon original brand artwork"
+  },
+  "n8n": {
+    "rect": [
+      600,
+      240,
+      120,
+      120
+    ],
+    "source": "https://raw.githubusercontent.com/devicons/devicon/master/icons/n8n/n8n-original.svg",
+    "type": "Devicon original brand artwork"
+  },
+  "nextjs": {
+    "rect": [
+      360,
+      0,
+      120,
+      120
+    ],
+    "source": "https://raw.githubusercontent.com/devicons/devicon/master/icons/nextjs/nextjs-original.svg",
+    "type": "Devicon original brand artwork"
+  },
+  "nginx": {
+    "rect": [
+      120,
+      240,
+      120,
+      120
+    ],
+    "source": "https://raw.githubusercontent.com/devicons/devicon/master/icons/nginx/nginx-original.svg",
+    "type": "Devicon original brand artwork"
+  },
+  "nodejs": {
+    "rect": [
+      480,
+      0,
+      120,
+      120
+    ],
+    "source": "https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg",
+    "type": "Devicon original brand artwork"
+  },
+  "nsgaiii": {
+    "rect": [
+      360,
+      480,
+      120,
+      120
+    ],
+    "source": "https://feathericons.com/",
+    "type": "Generic Feather pictogram"
+  },
+  "observe": {
+    "rect": [
+      720,
+      600,
+      120,
+      120
+    ],
+    "source": "https://feathericons.com/",
+    "type": "Generic Feather pictogram"
+  },
+  "playwright": {
+    "rect": [
+      720,
+      240,
+      120,
+      120
+    ],
+    "source": "https://raw.githubusercontent.com/devicons/devicon/master/icons/playwright/playwright-original.svg",
+    "type": "Devicon original brand artwork"
+  },
+  "portfolio": {
+    "rect": [
+      120,
+      480,
+      120,
+      120
+    ],
+    "source": "https://feathericons.com/",
+    "type": "Generic Feather pictogram"
+  },
+  "postgresql": {
+    "rect": [
+      360,
+      120,
+      120,
+      120
+    ],
+    "source": "https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg",
+    "type": "Devicon original brand artwork"
+  },
+  "prometheus": {
+    "rect": [
+      360,
+      240,
+      120,
+      120
+    ],
+    "source": "https://raw.githubusercontent.com/devicons/devicon/master/icons/prometheus/prometheus-original.svg",
+    "type": "Devicon original brand artwork"
+  },
+  "python": {
+    "rect": [
+      0,
+      120,
+      120,
+      120
+    ],
+    "source": "https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg",
+    "type": "Devicon original brand artwork"
+  },
+  "rabbitmq": {
+    "rect": [
+      720,
+      120,
+      120,
+      120
+    ],
+    "source": "https://raw.githubusercontent.com/devicons/devicon/master/icons/rabbitmq/rabbitmq-original.svg",
+    "type": "Devicon original brand artwork"
+  },
+  "react": {
+    "rect": [
+      240,
+      0,
+      120,
+      120
+    ],
+    "source": "https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg",
+    "type": "Devicon original brand artwork"
+  },
+  "redis": {
+    "rect": [
+      600,
+      120,
+      120,
+      120
+    ],
+    "source": "https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original.svg",
+    "type": "Devicon original brand artwork"
+  },
+  "repo": {
+    "rect": [
+      480,
+      480,
+      120,
+      120
+    ],
+    "source": "https://feathericons.com/",
+    "type": "Generic Feather pictogram"
+  },
+  "routeros": {
+    "rect": [
+      480,
+      360,
+      120,
+      120
+    ],
+    "source": "https://simpleicons.org/?q=Mikrotik",
+    "type": "Simple Icons brand mark"
+  },
+  "rust": {
+    "rect": [
+      240,
+      120,
+      120,
+      120
+    ],
+    "source": "https://raw.githubusercontent.com/devicons/devicon/master/icons/rust/rust-original.svg",
+    "type": "Devicon original brand artwork"
+  },
+  "star": {
+    "rect": [
+      600,
+      480,
+      120,
+      120
+    ],
+    "source": "https://feathericons.com/",
+    "type": "Generic Feather pictogram"
+  },
+  "streak": {
+    "rect": [
+      720,
+      480,
+      120,
+      120
+    ],
+    "source": "https://feathericons.com/",
+    "type": "Generic Feather pictogram"
+  },
+  "telegramapi": {
+    "rect": [
+      720,
+      360,
+      120,
+      120
+    ],
+    "source": "https://simpleicons.org/?q=Telegram",
+    "type": "Simple Icons brand mark"
+  },
+  "tensorflow": {
+    "rect": [
+      840,
+      240,
+      120,
+      120
+    ],
+    "source": "https://raw.githubusercontent.com/devicons/devicon/master/icons/tensorflow/tensorflow-original.svg",
+    "type": "Devicon original brand artwork"
+  },
+  "test": {
+    "rect": [
+      480,
+      600,
+      120,
+      120
+    ],
+    "source": "https://feathericons.com/",
+    "type": "Generic Feather pictogram"
+  },
+  "typescript": {
+    "rect": [
+      0,
+      0,
+      120,
+      120
+    ],
+    "source": "https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg",
+    "type": "Devicon original brand artwork"
+  },
+  "x": {
+    "rect": [
+      840,
+      360,
+      120,
+      120
+    ],
+    "source": "https://simpleicons.org/?q=X",
+    "type": "Simple Icons brand mark"
+  }
+}

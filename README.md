@@ -5,14 +5,14 @@
   <img src="assets/profile/motion/hero.gif" width="100%" alt="Amir Salahshur — Software Engineer. Full-stack engineering, DevOps and infrastructure, workflow automation, and applied AI.">
 </picture>
 
-<a href="https://github.com/amirsalahshur/amirsalahshur"><img src="assets/profile/motion/button-portfolio.png" height="36" alt="Portfolio"></a>
-<a href="https://github.com/amirsalahshur?tab=repositories"><img src="assets/profile/motion/button-github.png" height="36" alt="GitHub repositories"></a>
-<a href="https://linkedin.com/in/amirsalahshur"><img src="assets/profile/motion/button-linkedin.png" height="36" alt="LinkedIn"></a>
-<a href="mailto:amirsalahshur2@gmail.com"><img src="assets/profile/motion/button-email.png" height="36" alt="Email"></a>
-<a href="https://t.me/Amir_salahshurr"><img src="assets/profile/motion/button-telegram.png" height="36" alt="Telegram"></a>
-<a href="https://x.com/salahshur_amir"><img src="assets/profile/motion/button-x.png" height="36" alt="X / Twitter"></a>
+<a href="https://github.com/amirsalahshur/amirsalahshur"><img src="assets/profile/motion/button-portfolio.png" height="40" alt="Portfolio"></a>
+<a href="https://github.com/amirsalahshur?tab=repositories"><img src="assets/profile/motion/button-github.png" height="40" alt="GitHub repositories"></a>
+<a href="https://linkedin.com/in/amirsalahshur"><img src="assets/profile/motion/button-linkedin.png" height="40" alt="LinkedIn"></a>
+<a href="mailto:amirsalahshur2@gmail.com"><img src="assets/profile/motion/button-email.png" height="40" alt="Email"></a>
+<a href="https://t.me/Amir_salahshurr"><img src="assets/profile/motion/button-telegram.png" height="40" alt="Telegram"></a>
+<a href="https://x.com/salahshur_amir"><img src="assets/profile/motion/button-x.png" height="40" alt="X / Twitter"></a>
 
-[About](#about) · [Selected work](#selected-work) · [GitHub activity](#github-activity) · [Experience](#engineering-experience) · [Technical toolkit](#technical-toolkit)
+[About](#about) · [Technical toolkit](#technical-toolkit) · [Selected work](#selected-work) · [GitHub activity](#github-activity) · [Experience](#engineering-experience)
 
 </div>
 
@@ -31,6 +31,38 @@ I work across full-stack software engineering, workflow automation, infrastructu
   <source media="(prefers-reduced-motion: reduce)" srcset="assets/profile/motion/pipeline.png">
   <img src="assets/profile/motion/pipeline.gif" width="100%" alt="Engineering delivery workflow: design, build, test, deploy and observe.">
 </picture>
+
+## Technical toolkit
+
+### Full-stack
+
+<img src="assets/profile/skills/typescript.png" height="40" alt="TypeScript"> <img src="assets/profile/skills/javascript.png" height="40" alt="JavaScript"> <img src="assets/profile/skills/react.png" height="40" alt="React"> <img src="assets/profile/skills/nextjs.png" height="40" alt="Next.js"> <img src="assets/profile/skills/nodejs.png" height="40" alt="Node.js"> <img src="assets/profile/skills/express.png" height="40" alt="Express"> <img src="assets/profile/skills/htmlcss.png" height="40" alt="HTML / CSS">
+
+### Backend & data
+
+<img src="assets/profile/skills/python.png" height="40" alt="Python"> <img src="assets/profile/skills/go.png" height="40" alt="Go"> <img src="assets/profile/skills/rust.png" height="40" alt="Rust"> <img src="assets/profile/skills/postgresql.png" height="40" alt="PostgreSQL"> <img src="assets/profile/skills/mongodb.png" height="40" alt="MongoDB"> <img src="assets/profile/skills/redis.png" height="40" alt="Redis"> <img src="assets/profile/skills/rabbitmq.png" height="40" alt="RabbitMQ">
+
+### DevOps & networking
+
+<img src="assets/profile/skills/linux.png" height="40" alt="Linux"> <img src="assets/profile/skills/docker.png" height="40" alt="Docker"> <img src="assets/profile/skills/nginx.png" height="40" alt="Nginx"> <img src="assets/profile/skills/githubactions.png" height="40" alt="GitHub Actions"> <img src="assets/profile/skills/prometheus.png" height="40" alt="Prometheus"> <img src="assets/profile/skills/grafana.png" height="40" alt="Grafana"> <img src="assets/profile/skills/routeros.png" height="40" alt="RouterOS"> <img src="assets/profile/skills/git.png" height="40" alt="Git"> <img src="assets/profile/skills/kubernetes.png" height="40" alt="Kubernetes">
+
+### Automation & applied AI
+
+<img src="assets/profile/skills/n8n.png" height="40" alt="n8n"> <img src="assets/profile/skills/clickup.png" height="40" alt="ClickUp"> <img src="assets/profile/skills/telegramapi.png" height="40" alt="Telegram API"> <img src="assets/profile/skills/playwright.png" height="40" alt="Playwright"> <img src="assets/profile/skills/tensorflow.png" height="40" alt="TensorFlow"> <img src="assets/profile/skills/lstm.png" height="40" alt="LSTM"> <img src="assets/profile/skills/nsgaiii.png" height="40" alt="NSGA-III">
+
+<details>
+<summary>Complete technical toolkit</summary>
+
+| Discipline | Technologies |
+| --- | --- |
+| Full-stack | TypeScript, JavaScript, React, Next.js, Node.js, Express, HTML, CSS, REST APIs |
+| Backend & data | Python, Go, Rust, SQL, PostgreSQL, MongoDB, Redis, RabbitMQ, WebSockets |
+| DevOps & networking | Linux, Docker, Docker Compose, Kubernetes, Nginx, Git, GitHub Actions, Prometheus, Grafana, RouterOS |
+| Automation & AI | n8n, ClickUp API, Telegram Bot API, Playwright, TensorFlow, LSTM, NSGA-III, agent workflows |
+
+</details>
+
+<sub>Technology marks are sourced from [Devicon, Simple Icons and Feather](assets/profile/brand/README.md); conceptual icons are used for algorithms.</sub>
 
 ## Selected work
 
@@ -83,14 +115,14 @@ Some work belongs to private repositories or client environments. Summaries omit
   <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="assets/profile/motion/activity-dark.png">
   <source media="(prefers-reduced-motion: reduce)" srcset="assets/profile/motion/activity-light.png">
   <source media="(prefers-color-scheme: light)" srcset="assets/profile/motion/activity-light.gif">
-  <img src="assets/profile/motion/activity-dark.gif" width="100%" alt="Animated weekly contribution activity. The cursor identifies dates and authentic contribution counts.">
+  <img src="assets/profile/motion/activity-dark.gif" width="100%" alt="Animated weekly contribution line chart. The cursor identifies exact weeks and real contribution counts.">
 </picture>
 
 <picture>
   <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="assets/profile/motion/languages-dark.png">
   <source media="(prefers-reduced-motion: reduce)" srcset="assets/profile/motion/languages-light.png">
   <source media="(prefers-color-scheme: light)" srcset="assets/profile/motion/languages-light.gif">
-  <img src="assets/profile/motion/languages-dark.gif" width="100%" alt="Animated code language composition: proportional donut and bars based on reported code bytes in original public repositories.">
+  <img src="assets/profile/motion/languages-dark.gif" width="100%" alt="Animated code language composition with original language icons: proportional donut and bars based on reported code bytes in original public repositories.">
 </picture>
 
 </div>
@@ -113,36 +145,6 @@ Public GitHub data only; private engineering work is not represented. Language s
 - Developed and documented web applications, APIs, bot services, event-driven backends, and deployment tooling.
 - Worked with containerized services, reverse proxies, databases, routing automation, monitoring, and operational runbooks.
 - Explored game-platform architecture and applied AI for industrial optimization.
-
-## Technical toolkit
-
-### Full-stack
-
-<img src="assets/profile/skills/typescript.png" height="27" alt="TypeScript"> <img src="assets/profile/skills/javascript.png" height="27" alt="JavaScript"> <img src="assets/profile/skills/react.png" height="27" alt="React"> <img src="assets/profile/skills/nextjs.png" height="27" alt="Next.js"> <img src="assets/profile/skills/nodejs.png" height="27" alt="Node.js"> <img src="assets/profile/skills/express.png" height="27" alt="Express"> <img src="assets/profile/skills/htmlcss.png" height="27" alt="HTML / CSS">
-
-### Backend & data
-
-<img src="assets/profile/skills/python.png" height="27" alt="Python"> <img src="assets/profile/skills/go.png" height="27" alt="Go"> <img src="assets/profile/skills/rust.png" height="27" alt="Rust"> <img src="assets/profile/skills/postgresql.png" height="27" alt="PostgreSQL"> <img src="assets/profile/skills/mongodb.png" height="27" alt="MongoDB"> <img src="assets/profile/skills/redis.png" height="27" alt="Redis"> <img src="assets/profile/skills/rabbitmq.png" height="27" alt="RabbitMQ">
-
-### DevOps & networking
-
-<img src="assets/profile/skills/linux.png" height="27" alt="Linux"> <img src="assets/profile/skills/docker.png" height="27" alt="Docker"> <img src="assets/profile/skills/nginx.png" height="27" alt="Nginx"> <img src="assets/profile/skills/githubactions.png" height="27" alt="GitHub Actions"> <img src="assets/profile/skills/prometheus.png" height="27" alt="Prometheus"> <img src="assets/profile/skills/grafana.png" height="27" alt="Grafana"> <img src="assets/profile/skills/routeros.png" height="27" alt="RouterOS">
-
-### Automation & applied AI
-
-<img src="assets/profile/skills/n8n.png" height="27" alt="n8n"> <img src="assets/profile/skills/clickup.png" height="27" alt="ClickUp"> <img src="assets/profile/skills/telegramapi.png" height="27" alt="Telegram API"> <img src="assets/profile/skills/playwright.png" height="27" alt="Playwright"> <img src="assets/profile/skills/tensorflow.png" height="27" alt="TensorFlow"> <img src="assets/profile/skills/lstm.png" height="27" alt="LSTM"> <img src="assets/profile/skills/nsgaiii.png" height="27" alt="NSGA-III">
-
-<details>
-<summary>Complete technical toolkit</summary>
-
-| Discipline | Technologies |
-| --- | --- |
-| Full-stack | TypeScript, JavaScript, React, Next.js, Node.js, Express, REST APIs |
-| Backend & data | Python, Go, SQL, PostgreSQL, MongoDB, Redis, RabbitMQ, WebSockets |
-| DevOps & networking | Linux, Docker, Docker Compose, Nginx, Git, GitHub Actions, Prometheus, Grafana, RouterOS |
-| Automation & AI | n8n, ClickUp API, Telegram Bot API, Playwright, TensorFlow, LSTM, NSGA-III, agent workflows |
-
-</details>
 
 ## Connect
 
