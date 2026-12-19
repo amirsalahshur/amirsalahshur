@@ -1,51 +1,17 @@
 {
-  "name": "Amir Salahshur - Portfolio",
-  "short_name": "A. Salahshur",
-  "description": "Professional portfolio of Amir Salahshur - Software Developer & Problem Solver",
+  "name": "Amir Salahshur \u2014 Portfolio",
+  "short_name": "Amir Salahshur",
+  "description": "Software engineering, automation, infrastructure and applied AI.",
   "start_url": "/",
   "display": "standalone",
-  "background_color": "#ffffff",
-  "theme_color": "#0ea5e9",
-  "orientation": "portrait-primary",
+  "background_color": "#f7f8f6",
+  "theme_color": "#17684f",
   "icons": [
     {
-      "src": "/android-chrome-192x192.png",
-      "sizes": "192x192",
+      "src": "/icon.png",
+      "sizes": "128x128",
       "type": "image/png",
-      "purpose": "any maskable"
-    },
-    {
-      "src": "/android-chrome-512x512.png",
-      "sizes": "512x512",
-      "type": "image/png",
-      "purpose": "any maskable"
+      "purpose": "any"
     }
-  ],
-  "shortcuts": [
-    {
-      "name": "Projects",
-      "short_name": "Projects",
-      "description": "View my projects",
-      "url": "/#projects",
-      "icons": [
-        {
-          "src": "/android-chrome-192x192.png",
-          "sizes": "192x192"
-        }
-      ]
-    },
-    {
-      "name": "Contact",
-      "short_name": "Contact",
-      "description": "Get in touch",
-      "url": "/#contact",
-      "icons": [
-        {
-          "src": "/android-chrome-192x192.png",
-          "sizes": "192x192"
-        }
-      ]
-    }
-  ],
-  "categories": ["portfolio", "developer", "professional"]
+  ]
 }

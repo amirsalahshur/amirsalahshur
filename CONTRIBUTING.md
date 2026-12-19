@@ -1,146 +1,30 @@
-# Contributing to Amir Salahshur Portfolio
+# Contributing to Amir Salahshur's portfolio
 
-First off, thank you for considering contributing to this project! 🎉
+## Development
 
-## Code of Conduct
-
-This project and everyone participating in it is governed by our Code of Conduct. By participating, you are expected to uphold this code.
-
-## How Can I Contribute?
-
-### Reporting Bugs
-
-Before creating bug reports, please check the existing issues to avoid duplicates. When you create a bug report, include as many details as possible:
-
-- **Use a clear and descriptive title**
-- **Describe the exact steps to reproduce the problem**
-- **Provide specific examples**
-- **Describe the behavior you observed and what you expected**
-- **Include screenshots if relevant**
-- **Include your environment details** (OS, browser, Node version, etc.)
-
-### Suggesting Enhancements
-
-Enhancement suggestions are tracked as GitHub issues. When creating an enhancement suggestion, include:
-
-- **Use a clear and descriptive title**
-- **Provide a detailed description of the suggested enhancement**
-- **Explain why this enhancement would be useful**
-- **List any examples of similar features in other projects**
-
-### Pull Requests
-
-1. **Fork the repository** and create your branch from `main`
-2. **Install dependencies:** `npm install`
-3. **Make your changes** following the code style guidelines
-4. **Test your changes:** `npm run dev`
-5. **Build to ensure no errors:** `npm run build`
-6. **Commit your changes** using descriptive commit messages
-7. **Push to your fork** and submit a pull request
-
-#### Pull Request Guidelines
-
-- Follow the existing code style and conventions
-- Write clear, descriptive commit messages
-- Update documentation as needed
-- Add tests if applicable
-- Ensure all tests pass
-- Keep pull requests focused on a single concern
-
-## Development Setup
-
-### Prerequisites
-
-- Node.js (v18.0 or higher)
-- npm (v9.0 or higher)
-
-### Setup Steps
+Use Node.js 20 (the GitHub Pages build version) and npm.
 
 ```bash
-# Clone your fork
-git clone https://github.com/YOUR_USERNAME/amirsalahshur.git
-cd amirsalahshur
-
-# Add upstream remote
-git remote add upstream https://github.com/amirsalahshur/amirsalahshur.git
-
-# Install dependencies
-npm install
-
-# Start development server
+npm ci
 npm run dev
+npm run lint
+npm run build
 ```
 
-### Project Structure
+The build produces a static site in `out/`. GitHub Actions deploys the default branch to GitHub Pages.
 
-```
-├── app/           # Next.js app directory
-├── components/    # React components
-├── data/          # Content data
-├── lib/           # Utilities and configuration
-├── types/         # TypeScript types
-└── public/        # Static files
-```
+## Structure
 
-## Code Style Guidelines
+- `data/portfolio.ts` — public professional information, projects, and technical capabilities.
+- `app/page.tsx` — portfolio sections and the print-friendly résumé.
+- `components/PortfolioControls.tsx` — project filters, theme switching and print control.
+- `app/globals.css` — design tokens, responsive layout, accessibility and print styles.
+- `app/layout.tsx` — site metadata, canonical configuration and theme provider.
+- `public/` — static assets, social preview and GitHub Pages configuration.
+- `README.md` — public GitHub profile.
 
-### TypeScript
+## Content and quality
 
-- Use TypeScript for all new files
-- Define proper types for all props and functions
-- Avoid using `any` type
-- Use interfaces for object shapes
+Keep project descriptions factual, concise and consistent with the GitHub profile. Distinguish prototypes, sandbox implementations, ongoing work and confirmed production releases. Do not publish private repository links, sensitive client details, unverified metrics, testimonials or credentials.
 
-### React Components
-
-- Use functional components with hooks
-- Keep components small and focused
-- Use meaningful component and variable names
-- Add JSDoc comments for complex components
-
-### Styling
-
-- Use Tailwind CSS utility classes
-- Follow the existing design system
-- Maintain responsive design principles
-- Ensure accessibility standards are met
-
-### Commits
-
-Follow the [Conventional Commits](https://www.conventionalcommits.org/) specification:
-
-- `feat:` New feature
-- `fix:` Bug fix
-- `docs:` Documentation changes
-- `style:` Code style changes (formatting, etc.)
-- `refactor:` Code refactoring
-- `test:` Adding or updating tests
-- `chore:` Maintenance tasks
-
-Examples:
-```
-feat: add dark mode toggle
-fix: resolve navigation mobile menu issue
-docs: update README with deployment instructions
-style: format code with Prettier
-```
-
-## Testing
-
-Before submitting a pull request:
-
-1. Test your changes locally
-2. Build the project: `npm run build`
-3. Run linter: `npm run lint`
-4. Test in multiple browsers
-5. Test responsive design on different screen sizes
-
-## Questions?
-
-Feel free to open an issue with your question or reach out via:
-
-- Email: amirsalahshur2@gmail.com
-- Twitter: @salahshur_amir
-- GitHub Discussions
-
-Thank you for contributing! 🙌
+Before submitting a change, run the linter and production build. Check keyboard navigation, links, both color themes, mobile and desktop layout, project filters and the print résumé. Include reproduction steps and screenshots when reporting interface issues.

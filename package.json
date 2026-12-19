@@ -2,7 +2,7 @@
   "name": "amirsalahshur-portfolio",
   "version": "1.0.0",
   "private": true,
-  "description": "Professional portfolio website for Amir Salahshur - Software Developer",
+  "description": "Amir Salahshur's portfolio — software engineering, automation, infrastructure and applied AI.",
   "author": {
     "name": "Amir Salahshur",
     "email": "amirsalahshur2@gmail.com",
@@ -13,7 +13,7 @@
     "build": "next build",
     "start": "next start",
     "lint": "next lint",
-    "export": "next build && next export",
+    "export": "next build",
     "deploy": "npm run build && touch out/.nojekyll && touch out/CNAME && echo 'amirsalahshur.xyz' > out/CNAME"
   },
   "dependencies": {
