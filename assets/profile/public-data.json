@@ -1,10 +1,6 @@
 {
-  "as_of": "2026-12-19",
+  "as_of": "2026-12-20",
   "daily": [
-    {
-      "count": 0,
-      "date": "2025-12-20"
-    },
     {
       "count": 0,
       "date": "2025-12-21"
@@ -1458,16 +1454,20 @@
       "date": "2026-12-18"
     },
     {
-      "count": 5,
+      "count": 7,
       "date": "2026-12-19"
+    },
+    {
+      "count": 0,
+      "date": "2026-12-20"
     }
   ],
   "languages": {
     "CSS": 22313,
     "HTML": 164818,
     "JavaScript": 26728,
-    "Python": 14848,
-    "RouterOS Script": 18624,
+    "Python": 47636,
+    "RouterOS Script": 183961,
     "TypeScript": 24362
   },
   "original_repos": 5,
@@ -1489,7 +1489,7 @@
     {
       "fork": false,
       "name": "amirsalahshur",
-      "pushed_at": "2026-12-19T12:13:39Z",
+      "pushed_at": "2026-12-19T12:26:40Z",
       "stars": 0
     },
     {
@@ -1501,7 +1501,7 @@
     {
       "fork": false,
       "name": "Auto-Update-iranian-ips",
-      "pushed_at": "2025-10-25T18:40:43Z",
+      "pushed_at": "2026-12-19T12:27:12Z",
       "stars": 1
     },
     {
