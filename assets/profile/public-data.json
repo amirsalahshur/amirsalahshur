@@ -1,10 +1,6 @@
 {
-  "as_of": "2026-12-25",
+  "as_of": "2026-12-26",
   "daily": [
-    {
-      "count": 0,
-      "date": "2025-12-26"
-    },
     {
       "count": 0,
       "date": "2025-12-27"
@@ -1460,6 +1456,10 @@
     {
       "count": 0,
       "date": "2026-12-25"
+    },
+    {
+      "count": 0,
+      "date": "2026-12-26"
     }
   ],
   "languages": {
@@ -1467,7 +1467,7 @@
     "HTML": 164818,
     "JavaScript": 26728,
     "Python": 47636,
-    "RouterOS Script": 183961,
+    "RouterOS Script": 183885,
     "TypeScript": 24362
   },
   "original_repos": 5,
@@ -1489,7 +1489,7 @@
     {
       "fork": false,
       "name": "amirsalahshur",
-      "pushed_at": "2026-12-24T06:38:01Z",
+      "pushed_at": "2026-12-25T06:38:14Z",
       "stars": 0
     },
     {
